@@ -1,0 +1,18 @@
+{
+  "name": "frozen-object-test",
+  "version": "1.0.0",
+  "description": "FrozenObject generic type implementation",
+  "main": "frozen-object.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "demo": "ts-node demo.ts"
+  },
+  "keywords": ["typescript", "readonly", "generic"],
+  "author": "Mochammad David Ridwan",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
+
